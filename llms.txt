@@ -4,6 +4,8 @@
 > vouches, provenance, licensing, and trust. Differentiated by a `type` tag,
 > not by inventing new event kinds.
 
+Needs: Node.js 22+ or a browser. No network of its own: it builds event templates and the caller publishes them. Nostr keys to sign. No money, no account.
+
 nostr-attestations is a zero-dependency TypeScript library implementing NIP-VA
 (kind 31000 Verifiable Attestations). It provides builders, parsers, validators,
 and frozen test vectors for creating and consuming attestation events on Nostr.
